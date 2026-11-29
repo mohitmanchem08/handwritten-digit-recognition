@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+torch>=2.2,<3
+torchvision>=0.17,<1
+opencv-python-headless>=4.10,<5
+pillow>=10,<12

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "handwritten-digit-reader"
+version = "0.1.0"
+description = "A compact CNN demo for reading handwritten digits locally."
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "numpy>=1.24,<3",
+  "torch>=2.2,<3",
+  "torchvision>=0.17,<1",
+  "opencv-python-headless>=4.10,<5",
+  "pillow>=10,<12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
